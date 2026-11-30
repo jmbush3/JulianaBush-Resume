@@ -2,7 +2,7 @@
 
 
 
-### Brand Guide
+## Brand Guide
 
 **Colors:** Navy Blue (#202a44) and Gold (#ffc30b)
 
@@ -12,13 +12,13 @@
 
 
 
-### How to Open
+## How to Open
 
 Open the index.html
 
 
 
-### Project Goals
+## Project Goals
 
 1. Learn HTML and CSS basics
 2. Learn how to create responsive and accessible webpages
@@ -26,22 +26,24 @@ Open the index.html
 
 
 
-### File Structure
+## File Structure
 
 * /css - styling files
 * /components - repeated page elements
 * /images - images used in site
 
-### Tasks
+## Tasks
 
-1. Create a homepage
+1. Create a homepage (Complete)
 
-   1. Create repeated header navigation
-   2. Create repeated footer
-2. Create About Me page
+   1. Create repeated header navigation (Complete)
+   2. Create repeated footer (Complete)
+2. Create About Me page (Complete)
 
-   1. Include repeated header nav
-   2. Include repeated footer
-   3. Write biography
+   1. Include repeated header nav (Complete)
+   2. Include repeated footer (Complete)
+   3. Write biography (Complete)
    4. Include image of self
+
+3\. Fill out details about Color Contrast Checker project
 
