@@ -12,7 +12,9 @@ class MainHeader extends HTMLElement {
             aria-controls="main-nav-links">
             <span aria-hidden="true">&#9776;</span>
           </button>
-
+	<a class="nav-logo" href="index.html" aria-label="Juliana Bush Home Page">
+            <img src="images/jb-logo-inverted.svg" alt="">
+          </a>
 	 <ul id="main-nav-links">
           <li><a href="index.html">Home</a></li>
           <li><a href="work-history.html">Work History</a></li>

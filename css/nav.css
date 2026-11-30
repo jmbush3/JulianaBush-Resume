@@ -1,15 +1,15 @@
 /* MAIN NAVIGATION DESIGN */
-main-nav {
+.main-nav {
   display: flex;
   align-items: center;
-  justify-content: right;
-  padding: 18px clamp(16px, 6vw, 48px);
-  background: #202a44;
+  justify-content: space-between;
+  padding: 10px clamp(16px, 6vw, 48px);
   font-size: 1.0rem;
 }
 /* LIST DESIGN */
 .main-nav ul {
   display: flex;
+  align-items: center;
   gap: 16px;
   list-style: none;
   padding: 0;
@@ -24,11 +24,31 @@ main-nav {
   color: #ffc30B;
   font-weight: 600;
 }
+/* LOGO */
+.nav-logo {
+  display: flex;
+  align-items: center;
+  padding: 5px;
+  flex-shrink: 0;
+  margin: 10px;
+}
+.nav-logo:hover, .nav-logo:focus-visible {
+  outline: 3px solid #ffc30b;
+  outline-offset: 2px;
+  background: transparent;
+}
+.nav-logo img {
+  display: block;
+  height: 100px;
+  width: auto;
+  max-width: 160px;
+  object-fit: contain;
+}
 .main-nav .icon {
   display: none;
 }
 /* LINK DESIGN FOR HOVER AND KEYBOARD USERS */
-.main-nav a:hover, .main-nav a:focus-visible, .main-nav a.active {
+.main-nav a:not(.nav-logo):hover, .main-nav a:not(.nav-logo):focus-visible, .main-nav a.active {
   color: #000;
   background: #fff;
 }
