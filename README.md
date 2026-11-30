@@ -2,9 +2,19 @@
 
 
 
+### Brand Guide
+
+**Colors:** Navy Blue (#202a44) and Gold (#ffc30b)
+
+**Fonts:** Verdana, Arial, sans-serif (body text) and Verdana, Helvetica, sans-serif (headings)
+
+**Links:** Navy Blue (#202a44) and underlined when inactive and Gold (#ffc30b) background and underlined on hover
+
+
+
 ### How to Open
 
-Open the index.html 
+Open the index.html
 
 
 
